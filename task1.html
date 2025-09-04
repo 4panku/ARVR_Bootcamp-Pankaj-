@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+
+<head>
+  <title>A-Frame Ta</title>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
+
+<body>
+  <a-scene>
+    <!--Image Texture. -->
+    <a-sky src="galaxy.jpg"></a-sky>
+    
+    <a-sphere position="-2 1 -5" rotation="0 170 0" radius="1" src="earth.jpg" animation="property: rotation; to: 0 360 0; loop: true; dur: 3000"></a-sphere>
+    <a-text value="Earth" position="-2.5 -0.5 -5" color="White"></a-text>
+
+    <a-sphere position="4 2 -5" color="" radius="1.5" src="sun.jpg" animation="property: rotation; to: 0 360 0; loop: true; dur: 3000"></a-sphere>
+    <a-text value="Sun" position="4 0 -5" color="White"></a-text>
+
+    <a-sphere position="0 1 -8" color="#E8E0DF" radius="0.5" src="moon.jpg" animation="property: rotation; to: 0 360 0; loop: true; dur: 3000"></a-sphere>
+    <a-text value="Moon" position="0 0 -5" color="White"></a-text>
+  </a-scene>
+</body>
+
+</html>
